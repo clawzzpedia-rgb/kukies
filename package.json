@@ -1,0 +1,16 @@
+{
+  "name": "cookiegrab",
+  "version": "3.0",
+  "description": "🍪 Cookie Phishing Engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
